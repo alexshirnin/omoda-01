@@ -1,0 +1,111 @@
+.modal {
+  &-form{
+    &--wrap{
+      margin-bottom: 40px;
+    }
+    &--note{
+      font-size: 14px;
+      color: #BDC5D7;
+      margin-bottom: 15px;
+    }
+  }
+  &-input{
+    margin-bottom: 20px;
+    &:last-child{
+      margin-bottom: 0;
+    }
+    input{
+      width: 100%;
+      border: 1px solid rgba(#363E40, 0.3);
+      padding: 10px 15px;
+      background-color: transparent;
+      color: #363E40;
+      border-radius: 4px;
+      transition: 0.25s;
+      &:hover,
+      &:focus{
+        border-color: rgba(#363E40, 1);
+        transition: 0.25s;
+      }
+      &::placeholder {
+        color: rgba(#363E40 ,0.5);
+        transition: 0.25s;
+      }
+    }
+    &--label{
+      font-size: 14px;
+      transition: 0.25s;
+    }
+  }
+  &-check {
+    display: flex;
+    align-items: flex-start;
+    font-size: 15px;
+    font-weight: 300;
+    margin-bottom: 40px;
+    color: #363E40;
+    @media (max-width: 650px) {
+      font-size: 14px;
+    }
+    @media (max-width: 499px) {
+      font-size: 12px;
+    }
+    a{
+      color: #57B9D8;
+    }
+    &.trembling {
+      animation: 1.2s ease-in-out 0s normal none running trembling-animation;
+    }
+  }
+
+  &-button{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    .page-btn {
+      width: 100%;
+
+      &:disabled {
+        color: rgba(#fff, 0.5);
+        background: rgba(#57B9D8, 0.5);
+        font-weight: 400;
+        cursor: default;
+
+        &:after,
+        &:before {
+          display: none;
+        }
+      }
+    }
+    @media (max-width: 499px) {
+      .page-btn{
+        width: 100%;
+        justify-content: center;
+      }
+    }
+  }
+
+  .js-btn-submit.js-disabled {
+    &:before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background-color: transparent;
+      z-index: 10;
+    }
+  }
+}
+@keyframes trembling-animation {
+  0%, 50%, 100% {
+    transform: scale(1);
+  }
+  10%, 30% {
+    transform: scale(1.1);
+  }
+  20%, 40% {
+    transform: scale(1.0);
+  }
+}

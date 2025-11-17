@@ -1,0 +1,43 @@
+.modal .close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  opacity: 0.5;
+  z-index: 10; }
+  @media (max-width: 650px) {
+    .modal .close {
+      right: 10px;
+      top: 10px; } }
+  .modal .close:hover {
+    opacity: 1; }
+.modal-content {
+  background-color: #fff;
+  color: #363E40;
+  border-radius: 0; }
+.modal-img {
+  padding: 25px 40px 15px; }
+.modal-body {
+  padding: 0 60px 60px; }
+  @media (max-width: 650px) {
+    .modal-body {
+      padding: 0 30px 30px; } }
+.modal-title {
+  font-size: 34px;
+  font-weight: 900;
+  margin-bottom: 30px;
+  text-align: center;
+  text-transform: uppercase;
+  line-height: 1;
+  letter-spacing: 0.03em; }
+  @media (max-width: 649px) {
+    .modal-title {
+      font-size: 35px;
+      margin-bottom: 30px; } }
+  @media (max-width: 499px) {
+    .modal-title {
+      font-size: 30px;
+      margin-bottom: 20px; } }
+  @media (max-width: 340px) {
+    .modal-title {
+      font-size: 27px;
+      margin-bottom: 20px; } }

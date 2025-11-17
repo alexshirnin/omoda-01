@@ -1,0 +1,84 @@
+.credit {
+  margin-top: -400px;
+  padding-bottom: 100px; }
+  @media (max-width: 1199px) {
+    .credit {
+      margin-top: -300px;
+      padding-bottom: 80px; } }
+  @media (max-width: 991px) {
+    .credit {
+      margin-top: -250px; } }
+  @media (max-width: 767px) {
+    .credit {
+      margin-top: -150px;
+      padding-bottom: 40px; } }
+  .credit-image {
+    position: relative;
+    padding-bottom: 30px; }
+    @media (max-width: 576px) {
+      .credit-image {
+        padding-bottom: 15px; } }
+    .credit-image img {
+      width: 100%;
+      display: block;
+      min-height: 450px;
+      -o-object-fit: cover;
+         object-fit: cover; }
+    .credit-image .section-title {
+      position: absolute;
+      bottom: 60px;
+      width: 100%;
+      text-align: center;
+      color: #fff;
+      padding: 0 15px;
+      margin-bottom: 0; }
+      @media (max-width: 1199px) {
+        .credit-image .section-title {
+          bottom: 40px; } }
+      @media (max-width: 576px) {
+        .credit-image .section-title {
+          bottom: 20px; } }
+  .credit-list {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    width: 80%;
+    margin-left: 15%;
+    margin-bottom: 80px; }
+    .credit-list--point {
+      width: 50%;
+      font-size: 20px;
+      padding: 10px 15px 10px 40px;
+      font-weight: 600;
+      background: url("../img/ico-credit.svg") no-repeat 0 50%; }
+    @media (max-width: 1399px) {
+      .credit-list {
+        margin-left: 10%; } }
+    @media (max-width: 1199px) {
+      .credit-list {
+        width: 100%;
+        margin-left: 0; } }
+    @media (max-width: 991px) {
+      .credit-list--point {
+        font-size: 16px; } }
+    @media (max-width: 767px) {
+      .credit-list {
+        -webkit-box-orient: vertical;
+        -webkit-box-direction: normal;
+            -ms-flex-direction: column;
+                flex-direction: column;
+        margin-bottom: 30px; }
+        .credit-list--point {
+          width: 100%; } }
+  .credit-button {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center; }
+    @media (max-width: 450px) {
+      .credit-button .page-btn {
+        width: 100%; } }

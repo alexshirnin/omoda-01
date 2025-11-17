@@ -1,0 +1,409 @@
+.models{
+    position: relative;
+    &-bg{
+        img{
+            width: 100%;
+            max-height: 1000px;
+            object-position: 50% 100%;
+            display: block;
+            @media (max-width: 767px) {
+                min-height: 400px;
+            }
+            @media (max-width: 576px) {
+                min-height: 350px;
+            }
+        }
+    }
+    &-logo{
+        display: flex;
+        justify-content: center;
+        padding: 0 40px;
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        top: 100px;
+        width: 100%;
+        z-index: 2;
+        @media (max-width: 1199px) {
+            top: 50px;
+        }
+        @media (max-width: 767px) {
+            top: 30px;
+        }
+        @media (max-width: 576px) {
+            padding: 0 15px;
+        }
+        svg{
+            max-width: 100%;
+            height: 100%;
+            path{
+                transition: 0.5s;
+            }
+        }
+        &[data-color="black"]{
+            svg path{
+                fill: #A0A7B1;
+                transition: 0.5s;
+            }
+        }
+        &[data-color="dblue"]{
+            svg path{
+                fill: #AAB8C5;
+                transition: 0.5s;
+            }
+        }
+        &[data-color="green"]{
+            svg path{
+                fill: #B1C2BD;
+                transition: 0.5s;
+            }
+        }
+        &[data-color="lblue"]{
+            svg path{
+                fill: #ACBCCF;
+                transition: 0.5s;
+            }
+        }
+        &[data-color="white"]{
+            svg path{
+                fill: rgba(#fff, 0.7)
+            }
+        }
+    }
+    .slider-wrap{
+        position: absolute;
+        top: 200px;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 3;
+        @media (max-width: 1199px) {
+            top: 110px;
+        }
+        @media (max-width: 767px) {
+            top: 80px;
+        }
+        @media (max-width: 576px) {
+            top: 60px;
+        }
+    }
+    &-slider{
+        position: relative;
+        min-height: 570px;
+        display: flex;
+        justify-content: center;
+        z-index: 3;
+        img{
+            max-width: 1000px;
+            position: absolute;
+            opacity: 0;
+            transition: 0.5s;
+            &.active{
+                opacity: 1;
+                transition: 0.25s;
+            }
+        }
+        @media (max-width: 1700px) {
+            min-height: 35vw;
+            img{
+                max-width: 60vw;
+            }
+        }
+        @media (max-width: 1399px) {
+            min-height: 33vw;
+        }
+        //@media (max-width: 767px) {
+        //    min-height: 250px;
+        //    img{
+        //        min-width: 450px;
+        //    }
+        //}
+        //@media (max-width: 576px) {
+        //    min-height: 210px;
+        //    img{
+        //        min-width: 320px;
+        //    }
+        //}
+        &--dots{
+            display: flex;
+            justify-content: center;
+            position: relative;
+            z-index: 3;
+        }
+        &--dot{
+            width: 40px;
+            height: 40px;
+            margin: 0 20px;
+            cursor: pointer;
+            position: relative;
+            @media (max-width: 576px) {
+                width: 30px;
+                height: 30px;
+                margin: 0 15px;
+            }
+            &-bg{
+                width: 100%;
+                height: 100%;
+                display: inline-flex;
+                border-radius: 50%;
+                position: relative;
+                overflow: hidden;
+                &[data-color="black"]{background-color: #000}
+                &[data-color="blue"],
+                &[data-color="dblue"]{background-color: #182450}
+                &[data-color="green"],
+                &[data-color="greenHW"]{background-color: #ADCA96}
+                &[data-color="lblue"]{background-color: #96BACA}
+                &[data-color="white"],
+                &[data-color="whiteBR"],
+                &[data-color="whiteBRHB"]{background-color: #fff;}
+                &[data-color="grey"],
+                &[data-color="greyBR"]{background-color: #4c4e50}
+                &[data-color="silver"],
+                &[data-color="silverBR"],
+                &[data-color="silverBRHB"]{background-color: #818280}
+                &[data-color="greenHW"]{
+                    &:before{
+                        content: '';
+                        position: absolute;
+                        left: 0;
+                        top: 0;
+                        width: 100%;
+                        height: 20%;
+                        background-color: #fff;
+                    }
+                }
+                &[data-color="greyBR"],
+                &[data-color="whiteBR"],
+                &[data-color="whiteBRHB"],
+                &[data-color="silverBR"],
+                &[data-color="silverBRHB"]{
+                    &:before{
+                        content: '';
+                        position: absolute;
+                        left: 0;
+                        bottom: 0;
+                        width: 100%;
+                        height: 20%;
+                        background-color: #b30403;
+                    }
+                }
+                &[data-color="whiteBRHB"],
+                &[data-color="silverBRHB"]{
+                     &:after{
+                        content: '';
+                        position: absolute;
+                        left: 0;
+                        top: 0;
+                        width: 100%;
+                        height: 20%;
+                        background-color: #000;
+                    }
+                }
+            }
+            &:before{
+                content: '';
+                position: absolute;
+                left: -5px;
+                top: -5px;
+                width: calc(100% + 10px);
+                height: calc(100% + 10px);
+                background-color: transparent;
+                border-radius: 50%;
+                transition: 0.25s;
+            }
+            &.active{
+                &:before{
+                    background-color: #fff;
+                    transition: 0.25s;
+                }
+            }
+        }
+    }
+}
+
+.models-slider {
+    picture {
+        align-items: center;
+    }
+    &--image.active img{
+        opacity: 1;
+    }
+}
+@media (max-width: 1399px) {
+    .interior.spb .interior-preview--wrap img {
+        width: auto;
+    }
+    .interior.spb .interior-preview--wrap picture {
+        width: 30%;
+    }
+}
+@media (max-width: 1199px) {
+    .interior.spb .interior-preview--wrap picture {
+        width: calc(100% / 3)
+    }
+}
+
+.characteristic.spb {
+    .models-wraper {
+        position: absolute;
+        top: 21%;
+        left: 50%;
+        transform: translateX(-50%);
+        @media (max-width: 2200px) {
+            top: 17%;
+        }
+        @media (max-width: 2100px) {
+            top: 15%;
+        }
+        @media (max-width: 1926px) {
+            top: 21%;
+        }
+        @media (max-width: 1800px) {
+            top: 19%;
+        }
+        @media (max-width: 1650px) {
+            top: 17%;
+        }
+        @media (max-width: 1550px) {
+            top: 15%;
+        }
+        @media (max-width: 1450px) {
+            top: 13%;
+        }
+        @media (max-width: 1399px) {
+            top: 19%;
+        }
+        @media (max-width: 1299px) {
+            top: 17%;
+        }
+        @media (max-width: 1199px) {
+            top: 15%;
+        }
+        @media (max-width: 1099px) {
+            top: 12%;
+        }
+        @media (max-width: 1024px) {
+            top: 17%;
+        }
+        @media (max-width: 991px) {
+            top: 70px;
+        }
+        @media (max-width: 767px) {
+            top: 25px;
+        }
+    }
+
+    .models-logo {
+        position: static;
+        transform: none;
+    }
+
+    .models .slider-wrap {
+        display: flex;
+        top: 100px;
+        @media (max-width: 991px) {
+            flex-direction: column-reverse;
+        }
+    }
+
+    .models-slider {
+        min-width: 1100px;
+        min-height: 530px;
+        @media (max-width: 1926px) {
+            min-width: 800px;
+            min-height: 360px;
+        }
+        @media (max-width: 1399px) {
+            min-width: 600px;
+            min-height: auto;
+        }
+        @media (max-width: 991px) {
+            margin-top: 20px;
+        }
+    }
+
+    .models-slider img {
+        max-width: 1000px;
+        @media (max-width: 1926px) {
+            max-width: 700px;
+        }
+        @media (max-width: 1399px) {
+            max-width: 500px;
+        }
+        @media (max-width: 991px) {
+            max-width: 400px;
+        }
+        @media (max-width: 850px) {
+            max-width: 300px;
+        }
+    }
+
+    .models-slider--dots {
+        flex-direction: column;
+        @media (max-width: 991px) {
+            flex-direction: row;
+        }
+    }
+
+    .models-slider--dot {
+        margin: 10px 0;
+        @media (max-width: 1399px) {
+            margin: 5px 0;
+        }
+        @media (max-width: 991px) {
+            margin: 0 10px;
+        }
+    }
+
+    @media (max-width: 991px) {
+        &.spb .section-title {
+            top: 50px !important;
+        }
+        .characteristic-wrap {
+            top: 480px !important;
+        }
+        .characteristic-button {
+            margin-top: 50px !important;
+        }
+        .interior.spb {
+            margin-top: -38% !important;
+        }
+    }
+    @media (max-width: 850px) {
+        .characteristic-wrap {
+            top: 400px !important;
+        }
+    }
+    @media (max-width: 767px) {
+        .characteristic-wrap {
+            top: 350px !important;
+        }
+        .characteristic .section-title {
+            top: 30px !important;
+        }
+        .interior.spb {
+            margin-top: -47% !important;
+        }
+    }
+
+    @media (max-width: 640px) {
+        .interior.spb {
+            margin-top: -35% !important;
+        }
+    }
+    @media (max-width: 500px) {
+        .interior.spb {
+            margin-top: -55% !important;
+        }
+    }
+    @media (max-width: 400px) {
+        .interior.spb {
+            margin-top: -35% !important;
+        }
+    }
+    @media (max-width: 350px) {
+        .interior.spb {
+            margin-top: -18% !important;
+        }
+    }
+}

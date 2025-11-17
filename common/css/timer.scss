@@ -1,0 +1,96 @@
+.timer{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-color: #fff;
+  padding: 90px 15px;
+  &-text{
+    color: #363E40;
+    text-transform: uppercase;
+    margin-bottom: 50px;
+    text-align: center;
+  }
+  @media (max-width: 991px) {
+    padding: 50px 15px;
+  }
+  @media (max-width: 767px) {
+    flex-direction: column;
+    padding: 30px 15px;
+    &-text{
+      width: auto;
+      margin-right: 0;
+      margin-bottom: 15px;
+    }
+  }
+  @media (max-width: 767px) {
+    padding: 30px 15px 60px;
+  }
+  @media (max-width: 576px) {
+    padding: 60px 15px;
+  }
+}
+#timerJs{
+  script+div{
+    display: flex!important;
+    justify-content: space-around;
+  }
+  margin: 0;
+  .timer-element{
+    display: flex!important;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  @media (max-width: 1399px) {
+    zoom: 90%;
+    .timer-element{
+      span{
+        zoom: 0.99;
+        span{
+          zoom: 0.99;
+        }
+      }
+    }
+  }
+  @media (max-width: 1199px) {
+    zoom: 75%;
+  }
+  @media (max-width: 767px) {
+    zoom: 60%;
+    .timer-separator{
+      display: none!important;
+    }
+    .timer-element{
+      span > span{
+        zoom: 1.5;
+      }
+      span + span{
+        position: absolute;
+        bottom: -20px;
+        zoom: 2;
+        + span {
+          position: static;
+          zoom: 0.99;
+        }
+      }
+    }
+  }
+  @media (max-width: 576px) {
+    zoom: 50%;
+  }
+  @media (max-width: 499px) {
+    zoom: 38%;
+    .timer-element{
+      span > span{
+        zoom: 1.2;
+      }
+      span + span{
+        zoom: 2.7;
+      }
+    }
+  }
+  @media (max-width: 359px) {
+    zoom: 32%;
+  }
+}

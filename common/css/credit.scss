@@ -1,0 +1,85 @@
+.credit{
+    margin-top: -400px;
+    padding-bottom: 100px;
+    @media (max-width: 1199px) {
+        margin-top: -300px;
+        padding-bottom: 80px;
+    }
+    @media (max-width: 991px) {
+        margin-top: -250px;
+    }
+    @media (max-width: 767px) {
+        margin-top: -150px;
+        padding-bottom: 40px;
+    }
+    &-image{
+        position: relative;
+        padding-bottom: 30px;
+        @media (max-width: 576px) {
+            padding-bottom: 15px;
+        }
+        img{
+            width: 100%;
+            display: block;
+            min-height: 450px;
+            object-fit: cover;
+        }
+        .section-title{
+            position: absolute;
+            bottom: 60px;
+            width: 100%;
+            text-align: center;
+            color: #fff;
+            padding: 0 15px;
+            margin-bottom: 0;
+            @media (max-width: 1199px) {
+                bottom: 40px;
+            }
+            @media (max-width: 576px) {
+                bottom: 20px;
+            }
+        }
+    }
+    &-list{
+        display: flex;
+        flex-wrap: wrap;
+        width: 80%;
+        margin-left: 15%;
+        margin-bottom: 80px;
+        &--point{
+            width: 50%;
+            font-size: 20px;
+            padding: 10px 15px 10px 40px;
+            font-weight: 600;
+            background: url("../img/ico-credit.svg") no-repeat 0 50%;
+        }
+        @media (max-width: 1399px) {
+            margin-left: 10%;
+        }
+        @media (max-width: 1199px) {
+            width: 100%;
+            margin-left: 0;
+        }
+        @media (max-width: 991px) {
+            &--point{
+                font-size: 16px;
+            }
+        }
+        @media (max-width: 767px) {
+            flex-direction: column;
+            margin-bottom: 30px;
+            &--point{
+                width: 100%;
+            }
+        }
+    }
+    &-button{
+        display: flex;
+        justify-content: center;
+        @media (max-width: 450px) {
+            .page-btn{
+                width: 100%;
+            }
+        }
+    }
+}

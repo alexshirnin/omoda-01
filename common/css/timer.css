@@ -1,0 +1,101 @@
+.timer {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  background-color: #fff;
+  padding: 90px 15px; }
+  .timer-text {
+    color: #363E40;
+    text-transform: uppercase;
+    margin-bottom: 50px;
+    text-align: center; }
+  @media (max-width: 991px) {
+    .timer {
+      padding: 50px 15px; } }
+  @media (max-width: 767px) {
+    .timer {
+      -webkit-box-orient: vertical;
+      -webkit-box-direction: normal;
+          -ms-flex-direction: column;
+              flex-direction: column;
+      padding: 30px 15px; }
+      .timer-text {
+        width: auto;
+        margin-right: 0;
+        margin-bottom: 15px; } }
+  @media (max-width: 767px) {
+    .timer {
+      padding: 30px 15px 60px; } }
+  @media (max-width: 576px) {
+    .timer {
+      padding: 60px 15px; } }
+
+#timerJs {
+  margin: 0; }
+  #timerJs script + div {
+    display: -webkit-box !important;
+    display: -ms-flexbox !important;
+    display: flex !important;
+    -ms-flex-pack: distribute;
+        justify-content: space-around; }
+  #timerJs .timer-element {
+    display: -webkit-box !important;
+    display: -ms-flexbox !important;
+    display: flex !important;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center; }
+  @media (max-width: 1399px) {
+    #timerJs {
+      zoom: 90%; }
+      #timerJs .timer-element span {
+        zoom: 0.99; }
+        #timerJs .timer-element span span {
+          zoom: 0.99; } }
+  @media (max-width: 1199px) {
+    #timerJs {
+      zoom: 75%; } }
+  @media (max-width: 767px) {
+    #timerJs {
+      zoom: 60%; }
+      #timerJs .timer-separator {
+        display: none !important; }
+      #timerJs .timer-element span > span {
+        zoom: 1.5; }
+      #timerJs .timer-element span + span {
+        position: absolute;
+        bottom: -20px;
+        zoom: 2; }
+        #timerJs .timer-element span + span + span {
+          position: static;
+          zoom: 0.99; } }
+  @media (max-width: 576px) {
+    #timerJs {
+      zoom: 50%; } }
+  @media (max-width: 499px) {
+    #timerJs {
+      zoom: 38%; }
+      #timerJs .timer-element span > span {
+        zoom: 1.2; }
+      #timerJs .timer-element span + span {
+        zoom: 2.7; } }
+  @media (max-width: 359px) {
+    #timerJs {
+      zoom: 32%; } }

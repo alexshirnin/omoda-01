@@ -1,0 +1,173 @@
+.modal-form--wrap {
+	margin-bottom: 40px;
+}
+
+.modal-form--note {
+	font-size: 14px;
+	color: #BDC5D7;
+	margin-bottom: 15px;
+}
+
+.modal-input {
+	margin-bottom: 20px;
+}
+
+.modal-input:last-child {
+	margin-bottom: 0;
+}
+
+.modal-input input {
+	width: 100%;
+	border: 1px solid rgba(54, 62, 64, 0.3);
+	padding: 10px 15px;
+	background-color: transparent;
+	color: #363E40;
+	border-radius: 4px;
+	-webkit-transition: 0.25s;
+	transition: 0.25s;
+}
+
+.modal-input input:hover, .modal-input input:focus {
+	border-color: #363e40;
+	-webkit-transition: 0.25s;
+	transition: 0.25s;
+}
+
+.modal-input input::-webkit-input-placeholder {
+	color: rgba(54, 62, 64, 0.5);
+	-webkit-transition: 0.25s;
+	transition: 0.25s;
+}
+
+.modal-input input:-ms-input-placeholder {
+	color: rgba(54, 62, 64, 0.5);
+	-webkit-transition: 0.25s;
+	transition: 0.25s;
+}
+
+.modal-input input::-ms-input-placeholder {
+	color: rgba(54, 62, 64, 0.5);
+	-webkit-transition: 0.25s;
+	transition: 0.25s;
+}
+
+.modal-input input::placeholder {
+	color: rgba(54, 62, 64, 0.5);
+	-webkit-transition: 0.25s;
+	transition: 0.25s;
+}
+
+.modal-input--label {
+	font-size: 14px;
+	-webkit-transition: 0.25s;
+	transition: 0.25s;
+}
+
+.modal-check {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-align: start;
+	-ms-flex-align: start;
+	align-items: flex-start;
+	font-size: 15px;
+	font-weight: 300;
+	margin-bottom: 40px;
+	color: #363E40;
+}
+
+@media (max-width: 650px) {
+	.modal-check {
+		font-size: 14px;
+	}
+}
+
+@media (max-width: 499px) {
+	.modal-check {
+		font-size: 12px;
+	}
+}
+
+.modal-check a {
+	color: #57B9D8;
+}
+
+.modal-check.trembling {
+	-webkit-animation: 1.2s ease-in-out 0s normal none running trembling-animation;
+	animation: 1.2s ease-in-out 0s normal none running trembling-animation;
+}
+
+.modal-button {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-pack: center;
+	-ms-flex-pack: center;
+	justify-content: center;
+	position: relative;
+}
+
+.modal-button .page-btn {
+	width: 100%;
+}
+
+.modal-button .page-btn:disabled {
+	color: rgba(255, 255, 255, 0.5);
+	background: rgba(87, 185, 216, 0.5);
+	font-weight: 400;
+	cursor: default;
+}
+
+.modal-button .page-btn:disabled:after, .modal-button .page-btn:disabled:before {
+	display: none;
+}
+
+@media (max-width: 499px) {
+	.modal-button .page-btn {
+		width: 100%;
+		-webkit-box-pack: center;
+		-ms-flex-pack: center;
+		justify-content: center;
+	}
+}
+
+.modal .js-btn-submit.js-disabled:before {
+	content: '';
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	background-color: transparent;
+	z-index: 10;
+}
+
+@-webkit-keyframes trembling-animation {
+	0%, 50%, 100% {
+		-webkit-transform: scale(1);
+		transform: scale(1);
+	}
+	10%, 30% {
+		-webkit-transform: scale(1.1);
+		transform: scale(1.1);
+	}
+	20%, 40% {
+		-webkit-transform: scale(1);
+		transform: scale(1);
+	}
+}
+
+@keyframes trembling-animation {
+	0%, 50%, 100% {
+		-webkit-transform: scale(1);
+		transform: scale(1);
+	}
+	10%, 30% {
+		-webkit-transform: scale(1.1);
+		transform: scale(1.1);
+	}
+	20%, 40% {
+		-webkit-transform: scale(1);
+		transform: scale(1);
+	}
+}
